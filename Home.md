@@ -1,6 +1,6 @@
-Welcome to the testing_public wiki!
+![](life.jpeg)Welcome to the testing_public wiki!
 <h1>Installation of CQube</h1>
-<img src="life.jpeg">
+
 </h3>For Linux</h3>
 
 - Open Terminal
